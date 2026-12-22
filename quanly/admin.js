@@ -285,7 +285,7 @@ function editPlant(id) {
   const photos = photoField(form.querySelector('#photos'), current.photos, { multiple: true, name: () => form.elements.name.value });
   const quotes = form.querySelector('#quotes');
   const addQuote = (quote = {}) => {
-    quotes.insertAdjacentHTML('beforeend', `<div class="quote"><textarea rows="3" data-part="text" aria-label="Câu trích" placeholder="Chép câu văn vào đây, không cần dấu ngoặc kép">${esc(quote.text)}</textarea><div class="quote-source"><input data-part="book" list="book-titles" aria-label="Trích từ sách" placeholder="Tên sách" value="${esc(bookTitle(quote.book))}" /><input data-part="page" aria-label="Trang" placeholder="Trang" value="${esc(quote.page)}" /><button type="button" data-drop-quote>Bỏ</button></div></div>`);
+    quotes.insertAdjacentHTML('beforeend', `<div class="quote"><textarea rows="3" data-part="text" aria-label="Câu trích" placeholder="Chép câu văn vào đây, không cần dấu ngoặc kép">${esc(quote.text)}</textarea><div class="quote-source"><input data-part="book" list="book-titles" aria-label="Trích từ sách" placeholder="Tên sách" value="${esc(bookTitle(quote.book))}" /><input data-part="page" aria-label="Trang" placeholder="Trang" value="${esc(quote.page)}" /><button type="button" data-drop-quote>Bỏ</button></div><label class="scene"><input type="checkbox" data-part="scene" ${quote.scene ? 'checked' : ''} /> Đây là lời mô tả cảnh, không phải câu nguyên văn</label></div>`);
   };
   (current.quotes.length ? current.quotes : [{}]).forEach(addQuote);
   form.querySelector('#add-quote').addEventListener('click', () => { addQuote(); quotes.lastElementChild.querySelector('textarea').focus(); });
@@ -293,7 +293,7 @@ function editPlant(id) {
   setupForm(form, '#cay', async values => {
     const collected = [...quotes.children].map(item => {
       const part = name => item.querySelector(`[data-part=${name}]`).value.trim();
-      return { text: part('text').replace(/^["“”]+|["“”]+$/g, ''), book: bookValue(part('book')), page: part('page') };
+      return { text: part('text').replace(/^["“”]+|["“”]+$/g, ''), book: bookValue(part('book')), page: part('page'), ...(item.querySelector('[data-part=scene]').checked && { scene: true }) };
     });
     if (collected.some(quote => !quote.text && (quote.book || quote.page))) throw new Error('Có trích dẫn điền sách hoặc trang nhưng chưa có câu trích.');
     const next = { id: plant?.id || uniqueId(values.name, plants.map(item => item.id)), name: values.name, nameEn: values.nameEn, book: bookValue(values.book), note: values.note, noteEn: values.noteEn, photos: [...photos], quotes: collected.filter(quote => quote.text) };

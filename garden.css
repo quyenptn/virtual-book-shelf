@@ -26,5 +26,6 @@
 .plant-copy figure{margin:30px 0 0}
 .plant-copy blockquote{margin:0;font:italic 400 19px/1.75 var(--serif);color:#384b43;white-space:pre-line}
 .plant-copy blockquote:before{content:'“'}.plant-copy blockquote:after{content:'”'}
+.plant-copy blockquote.scene{font-style:normal;font-size:17px}.plant-copy blockquote.scene:before,.plant-copy blockquote.scene:after{content:none}
 .plant-copy figcaption{margin-top:8px;color:#6b6a62}
 @media(max-width:600px){#garden{padding:28px 20px 60px}.plant-grid{grid-template-columns:1fr 1fr;gap:26px 14px}.plant-card strong{font-size:17px}.plant-blank{padding:14px}.plant-blank em{font-size:13px;-webkit-line-clamp:6}.plant-copy{padding:26px 22px 32px}.plant-copy h2{font-size:27px}}
