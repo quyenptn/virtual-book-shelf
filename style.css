@@ -96,8 +96,7 @@ dialog{border:1px solid #e5e0d5;border-radius:8px;background:#fdfbf6;color:var(-
 .room-cat.petted .heart-two{animation-delay:.15s}.room-cat.petted .heart-three{animation-delay:.3s}
 @keyframes sleep-breath{50%{transform:scaleY(1.04);transform-origin:bottom}}
 @media(prefers-reduced-motion:reduce){.room-cat.petted .cat-heart{opacity:1}.room-cat.petted .heart-two{transform:translate(-10px,-8px)}.room-cat.petted .heart-three{transform:translate(4px,-6px)}}
-.reading-status-field{display:flex;flex-direction:column;gap:6px;margin-top:17px;font-size:10px;color:var(--muted)}
-.reading-status-field select{padding:9px 12px;border:1px solid #d7dfcf;border-radius:4px;font:inherit;background:#f0f3e9;color:var(--green);max-width:220px}
+.shelf-status{margin-top:17px;font-size:11px;color:var(--muted)}.shelf-status strong{color:var(--green);font-weight:600}
 @keyframes tail-sway{0%,100%{transform:rotate(25deg)}50%{transform:rotate(5deg)}}
 @keyframes cat-love{0%{opacity:0;transform:translate(0,3px) scale(.6)}20%,55%{opacity:1}100%{opacity:0;transform:translate(var(--heart-drift,0),-45px) scale(1.1)}}
 @media(max-width:1000px) and (min-width:701px){.cover-room .shelf-label{padding:0 8px;gap:6px}.cover-room .shelf-label>span:nth-child(2){font-size:11px}.cover-room .shelf-label small{font-size:8px}.sofa{width:190px}.cover-room .window{width:140px}.cover-room .cover-row{gap:8px;padding-left:5px;padding-right:5px}}
@@ -209,6 +208,8 @@ dialog{border:1px solid #e5e0d5;border-radius:8px;background:#fdfbf6;color:var(-
 html[lang=en] .cover-room .shelf-label>span:nth-child(2){line-height:1.35}
 html[lang=en] .cover-room .shelf-label small{line-height:1.45}
 @media(max-width:600px){.site-header{height:auto;min-height:75px;flex-wrap:wrap;padding:13px 0 0;gap:4px 12px}.site-header .brand{order:0}.header-tools{order:1;margin-left:auto;gap:9px}.site-header nav{order:2;flex-basis:100%;justify-content:center;gap:26px}.site-header .nav-link{height:38px;font-size:10px}.language-switch button{height:25px;width:27px}}
+@media(max-width:600px){.site-header nav{flex-wrap:wrap;gap:0 18px;padding:0 12px}.site-header .nav-link{height:32px;font-size:11px;white-space:nowrap}}
+@media(min-width:601px) and (max-width:1100px){.site-header{padding:0 24px}.site-header nav{gap:18px}.site-header .nav-link{font-size:11px;white-space:nowrap}}
 .drinks-room{max-width:1240px;width:calc(100% - 48px);margin:42px auto;scroll-margin-top:24px}.drinks-room h1,.drinks-room h2{font:400 25px var(--serif);margin:7px 0 10px}.drinks-intro{max-width:620px;margin:0 0 12px;font-size:13px;line-height:1.75;opacity:.82}.site-header a.nav-link{display:inline-flex;align-items:center;text-decoration:none}
 .mobile-shelf-tabs{display:none}
 #flower-print{cursor:pointer;padding:0}

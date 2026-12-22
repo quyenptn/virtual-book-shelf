@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff7e6" />
+    <meta name="description" content="Nhật ký đọc của Literati: chuyện sách, những trang giấy và những ngày chậm rãi." />
+    <title>Nhật ký đọc — Literati</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css?v=quanly-20261222" />
+    <link rel="stylesheet" href="blog.css?v=quanly-20261222" />
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+    <script src="posts.js" defer></script>
+    <script src="blog.js?v=quanly-20261222" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Literati, trang chủ"><span class="brand-mark"><i data-lucide="book-open"></i></span> Literati <span class="brand-dot">.</span></a>
+      <nav aria-label="Điều hướng chính"><a class="nav-link" id="room-nav" href="index.html">Phòng đọc sách</a><a class="nav-link" id="drinks-nav" href="drinks.html">Phòng trà & cà phê</a><a class="nav-link active" id="blog-nav" href="blog.html" aria-current="page">Nhật ký đọc</a><a class="nav-link" id="garden-nav" href="garden.html">Cây trong sách</a></nav>
+    </header>
+    <main class="journal">
+      <section id="blog-list" aria-labelledby="blog-title">
+        <div class="journal-masthead"><div><p class="eyebrow" id="blog-kicker"></p><h1 id="blog-title"></h1></div><p id="blog-intro"></p></div>
+        <div id="featured-post"></div>
+        <div class="journal-index"><div class="journal-index-head"><div><p class="eyebrow" id="index-kicker"></p><h2 id="index-title"></h2></div><span id="post-count"></span></div>
+          <div class="journal-controls"><div id="topic-filters" class="journal-topics" role="group" aria-label="Lọc bài viết"></div><label class="journal-search"><i data-lucide="search" aria-hidden="true"></i><input id="post-search" type="search" /></label></div>
+          <div id="post-list" class="post-list"></div><p id="no-posts" class="journal-empty" hidden></p>
+        </div>
+      </section>
+      <article id="blog-article" class="journal-article" hidden><a class="journal-back" href="blog.html"><i data-lucide="arrow-left"></i> <span id="back-label"></span></a><div id="article-content"></div><a class="journal-back journal-end" href="blog.html"><i data-lucide="arrow-left"></i> <span id="back-end-label"></span></a></article>
+    </main>
+    <footer><a class="brand" href="index.html">Literati<span class="brand-dot">.</span></a><p>Một nơi nhỏ. Những câu chuyện lớn.</p><span>Chậm lại, và đọc một chút.</span></footer>
+  </body>
+</html>

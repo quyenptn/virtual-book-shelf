@@ -9,10 +9,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css?v=google-form-20261003" />
+    <link rel="stylesheet" href="style.css?v=quanly-20261222" />
     <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
-    <script src="i18n.js?v=google-form-20261003" defer></script>
-    <script src="app.js?v=google-form-20261003" defer></script>
+    <script src="i18n.js?v=quanly-20261222" defer></script>
+    <script src="data/library.js" defer></script>
+    <script src="books-data.js?v=quanly-20261222" defer></script>
+    <script src="app.js?v=quanly-20261222" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -20,6 +22,8 @@
       <nav aria-label="Điều hướng chính">
         <button class="nav-link active" id="room-nav">Phòng đọc sách</button>
         <a class="nav-link" id="drinks-nav" href="drinks.html">Phòng trà & cà phê</a>
+        <a class="nav-link" id="blog-nav" href="blog.html">Nhật ký đọc</a>
+        <a class="nav-link" id="garden-nav" href="garden.html">Cây trong sách</a>
         <button class="nav-link" id="saved-nav"><span id="saved-label">Sách đã lưu</span> <span id="saved-count">0</span></button>
       </nav>
       <div class="header-tools"><div class="language-switch" role="group" aria-label="Ngôn ngữ / Language"><button data-language="vi" lang="vi" aria-label="Tiếng Việt" aria-pressed="true">VI</button><button data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button></div><button class="icon-button search-toggle" id="search-toggle" aria-label="Tìm sách" title="Tìm sách"><i data-lucide="search"></i></button></div>

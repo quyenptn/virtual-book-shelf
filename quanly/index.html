@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Quản lý — Literati</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="admin.css" />
+    <script src="admin.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="../index.html">← Về kệ sách</a>
+      <nav aria-label="Mục quản lý"><a href="#sach">Sách</a><a href="#blog">Blog</a><a href="#cay">Cây</a></nav>
+      <div class="publish"><span id="pending"></span><button id="publish" class="primary" type="button" disabled>Đăng lên web</button></div>
+    </header>
+    <main id="view"><p>Đang mở…</p></main>
+    <dialog id="publish-dialog"><h2>Đăng lên web?</h2><p>Những thay đổi này sẽ hiện công khai trên website:</p><ul id="publish-files"></ul><div class="actions"><button id="publish-confirm" class="primary" type="button">Đăng lên web</button><button id="publish-cancel" type="button">Để sau</button></div></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
